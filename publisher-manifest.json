@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "5d55d7ed3bc2504636c3b661",
+  "owner": "jxedmwqn",
+  "repo": "page-2544ae4c6285509334fd7a87",
+  "title": "clashmi苹果",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "2544ae4c6285509334fd7a87",
+      "a": "clashmi苹果",
+      "b": "",
+      "entity": "clashmi苹果",
+      "brand": "clashmi苹果",
+      "separator": "",
+      "path": "index.html",
+      "hash": "ec9cd0fa38bd914ec05d10f6b7daebf8be3310646021b49f5da23606417be2eb",
+      "content": {
+        "keyword1": "clashmi苹果",
+        "keyword2": "",
+        "primary_entity": "clashmi苹果",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "clashmi苹果是苹果用户专属的高速网络加速平台，提供稳定节点、流媒体解锁及多设备支持。立即下载官网客户端开启加速之旅！",
+          "AI_DESCRIPTION": "clashmi苹果是苹果用户专属的高速网络加速平台，提供稳定节点、流媒体解锁及多设备支持。立即下载官网客户端开启加速之旅！"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        :root {\n            --purple: #7c3aed;\n            --lightgray: #f3f4f6;\n            --white: #ffffff;\n            --text: #1f2937;\n        }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            line-height: 1.6;\n            color: var(--text);\n            background-color: var(--lightgray);\n            margin: 0;\n            padding: 0;\n        }\n        header {\n            background: linear-gradient(135deg, var(--purple), #6b21a8);\n            color: white;\n            padding: 1rem;\n            position: sticky;\n            top: 0;\n            z-index: 10;\n        }\n        .logo {\n            font-size: 1.5rem;\n            font-weight: bold;\n        }\n        nav a {\n            color: white;\n            margin: 0 1rem;\n            text-decoration: none;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 2rem 1rem;\n        }\n        h1 {\n            color: var(--purple);\n        }\n        .section {\n            margin-bottom: 3rem;\n        }\n        .hero {\n            background: linear-gradient(135deg, #6b21a8, #4c1d95);\n            color: white;\n            padding: 4rem 1rem;\n            text-align: center;\n        }\n        .plans-grid {\n            display: grid;\n            grid-template-columns: 1fr;\n            gap: 1.5rem;\n        }\n        @media (min-width: 768px) {\n            .plans-grid {\n                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));\n            }\n        }\n        .plan-card {\n            background: white;\n            border-radius: 12px;\n            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);\n            padding: 1.5rem;\n            border: 2px solid transparent;\n            transition: all 0.3s;\n        }\n        .plan-card.featured {\n            border-color: var(--purple);\n            transform: scale(1.05);\n        }\n        .plan-card header {\n            color: var(--purple);\n            font-size: 1.25rem;\n            margin-bottom: 1rem;\n        }\n        .plan-card .price {\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: var(--text);\n        }\n        .plan-card .annual {\n            color: #16a34a;\n            font-weight: 600;\n        }\n        .features {\n            list-style: none;\n            padding: 0;\n        }\n        .features li {\n            padding: 0.5rem 0;\n            position: relative;\n            padding-left: 1.5rem;\n        }\n        .features li:before {\n            content: \"✓\";\n            position: absolute;\n            left: 0;\n            color: var(--purple);\n        }\n        .config-steps {\n            background: white;\n            padding: 2rem;\n            border-radius: 12px;\n        }\n        details {\n            background: white;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n            overflow: hidden;\n            box-shadow: 0 2px 4px rgba(0,0,0,0.1);\n        }\n        summary {\n            padding: 1rem;\n            font-weight: bold;\n            cursor: pointer;\n            background: var(--lightgray);\n        }\n        .faq-content {\n            padding: 1rem;\n        }\n        footer {\n            background: #1f2937;\n            color: white;\n            padding: 2rem;\n            text-align: center;\n        }\n    </style>\n\n\n    <header>\n        <div class=\"logo\">clashmi苹果</div>\n        <nav>\n            <a href=\"#plans\">方案</a>\n            <a href=\"#config\">配置</a>\n            <a href=\"#faq\">FAQ</a>\n        </nav>\n    </header>\n    <main>\n        <section class=\"hero\">\n            <h1>clashmi苹果 苹果设备专属加速器</h1>\n            <p>高速稳定节点 • 完美解锁流媒体 • 支持 3-20 台设备</p>\n        </section>\n        <section class=\"section\">\n            <h2>品牌简介</h2>\n            <p>clashmi苹果是专为苹果用户精心打造的智能代理加速平台，基于经典 Clash 协议，为 iOS 和 macOS 设备提供全球高速节点服务。无论您是日常上网、追剧看片还是在线游戏，都能获得极致体验。</p>\n        </section>\n        <section class=\"section\">\n            <h2>使用场景</h2>\n            <ul>\n                <li>苹果设备日常网络加速</li>\n                <li>流媒体平台解锁</li>\n                <li>多人在线游戏优化</li>\n                <li>团队企业级路由配置</li>\n            </ul>\n        </section>\n        <section id=\"plans\" class=\"section\">\n            <h2>资费方案</h2>\n            <div class=\"plans-grid\">\n                <div class=\"plan-card\">\n                    <header>基础版</header>\n                    <div class=\"price\">¥15/月</div>\n                    <div class=\"annual\">按年付仅需 ¥150/年</div>\n                    <ul class=\"features\">\n                        <li>每月 100GB 极速流量</li>\n                        <li>支持 3 台设备同时在线</li>\n                        <li>解锁基础流媒体</li>\n                        <li>普通线路节点池</li>\n                    </ul>\n                </div>\n                <div class=\"plan-card featured\">\n                    <header>旗舰版</header>\n                    <div class=\"price\">¥35/月</div>\n                    <div class=\"annual\">按年付仅需 ¥350/年</div>\n                    <ul class=\"features\">\n                        <li>每月 300GB 极速流量</li>\n                        <li>支持 5 台设备同时在线</li>\n                        <li>全节点原生流媒体解锁</li>\n                        <li>IPLC 专线游戏加速优化</li>\n                        <li>7x24 优先工单支持</li>\n                    </ul>\n                </div>\n                <div class=\"plan-card\">\n                    <header>团队版</header>\n                    <div class=\"price\">¥85/月</div>\n                    <div class=\"annual\">按年付仅需 ¥850/年</div>\n                    <ul class=\"features\">\n                        <li>每月 1000GB 极速流量</li>\n                        <li>支持 20 台设备同时在线</li>\n                        <li>VIP 专属高带宽节点</li>\n                        <li>支持企业定制路由</li>\n                        <li>专属客户经理服务</li>\n                    </ul>\n                </div>\n            </div>\n        </section>\n        <section id=\"config\" class=\"section\">\n            <h2>配置流程</h2>\n            <div class=\"config-steps\">\n                <ol>\n                    <li>访问官网下载官方 Clash 客户端</li>\n                    <li>登录账号获取订阅链接</li>\n                    <li>在客户端导入订阅链接</li>\n                    <li>选择优质节点连接</li>\n                    <li>享受高速网络服务</li>\n                </ol>\n            </div>\n        </section>\n        <section id=\"faq\" class=\"section\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>1. clashmi苹果是什么？</summary>\n                <div class=\"faq-content\">\n                    <p>clashmi苹果是专为苹果设备用户提供的高速网络加速服务，基于 Clash 协议，拥有全球优质节点，支持流媒体解锁和多设备连接。</p>\n                </div>\n            </details>\n            <details>\n                <summary>2. 如何获取订阅链接？</summary>\n                <div class=\"faq-content\">\n                    <p>在官网注册账号后，登录个人中心即可获取专属订阅链接。</p>\n                </div>\n            </details>\n            <details>\n                <summary>3. 支持哪些设备？</summary>\n                <div class=\"faq-content\">\n                    <p>完美支持 iOS、iPadOS、macOS 设备，同时支持多台设备在线使用。</p>\n                </div>\n            </details>\n            <details>\n                <summary>4. 流量如何计算？</summary>\n                <div class=\"faq-content\">\n                    <p>每月流量以 GB 为单位，按实际使用量计算，包月制。</p>\n                </div>\n            </details>\n            <details>\n                <summary>5. 能解锁哪些平台？</summary>\n                <div class=\"faq-content\">\n                    <p>基础版支持 Netflix、YouTube 等主流流媒体；旗舰版提供全节点原生解锁。</p>\n                </div>\n            </details>\n            <details>\n                <summary>6. 如何联系客服？</summary>\n                <div class=\"faq-content\">\n                    <p>7x24 工单支持，旗舰版提供专属客户经理服务。</p>\n                </div>\n            </details>\n        </section>\n    <section><h2>套餐</h2>{{PLANS_HTML}}</section><section><h2>客户端</h2>{{CLIENTS_HTML}}</section></main>\n    <footer>\n        <p>© 2024 clashmi苹果 官网 • 友情链接：官网下载 · 订阅指南 · 节点列表</p>\n    </footer>\n\n",
+          "hash": "29cd24b081ef94c371c5134b70a9406bde8addb76134c279ffb7a73136111db0",
+          "seo": {
+            "title": "clashmi苹果 - 苹果设备专属加速器 | 客户端下载 | 官网",
+            "keywords": "clashmi苹果,苹果加速器,clash客户端下载,vpn加速器,机场订阅",
+            "description": "clashmi苹果是苹果用户专属的高速网络加速平台，提供稳定节点、流媒体解锁及多设备支持。立即下载官网客户端开启加速之旅！"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "gaobufc.cn",
+    "host": "p-0221e0d7ce.gaobufc.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "b59b17fcd958e32444cb01983570de9eba99095480bb5b676a5697b78db5451d",
+    "sitemap.xml": "9d5dd8bde3de3259c1937b6dd83bb8b91db1a94ee177a6bee2de1afa089d88a1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8a1109af17af5707f42680505c27886877f444a2e59edc3ed095cd4d368e8cde",
+    "robots.txt": "3dada37873adaa8036ff9552b9501f3ce4f6d28800d7c303c3f319bde30a7750",
+    "3adaa2eb80eb3617c2e11c0607501e56.txt": "da080cc56f3847790df46bbfdf1124200978c2118b47d4f5d948f730c97a5b26"
+  },
+  "revision": "2f7093ee32fcdf381f701ea37cd2ccdb9e43e65337afe292e1733765406e8bce"
+}
